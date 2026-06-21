@@ -1,0 +1,20 @@
+# ===== Unreal Engine generated folders (NEVER commit these) =====
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+
+# Visual Studio / Rider
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+.idea/
+
+# OS junk
+Thumbs.db
+.DS_Store
